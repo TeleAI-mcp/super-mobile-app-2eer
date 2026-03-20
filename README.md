@@ -1,2 +1,3 @@
-# super-mobile-app-2eer
-A mobile application for modern development workflows
+# Super Mobile App 2Eer
+
+A mobile application for modern development workflows.
